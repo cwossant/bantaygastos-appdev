@@ -8,5 +8,6 @@ This folder contains mobile UX practices adapted from the GeoFlora UI/UX Design 
 - [[BantayGastos Mobile Flow Checklist]]
 - [[BantayGastos Component Inventory]]
 - [[Source and Adaptation Notes]]
+- [[GeoFlora Mobile Skill Index]]
 
 The source material was adapted to BantayGastos. GeoFlora-specific requirements such as plant identification, maps, botanical catalog records, and contribution review are not product requirements for this project.
