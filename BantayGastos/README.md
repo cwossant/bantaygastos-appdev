@@ -11,3 +11,4 @@ This vault contains the product, technical, and delivery notes for GastosShield 
 - [[Team and Responsibilities]]
 - [[Risks and Limitations]]
 - [[Later Phases]]
+- [[Design Skills/README]]
