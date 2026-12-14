@@ -1,0 +1,27 @@
+# Android Studio
+.idea/
+*.iml
+.gradle/
+local.properties
+
+# Build output
+/build/
+*/build/
+*.apk
+*.aab
+
+# Secrets and generated files
+*.jks
+*.keystore
+google-services.json
+.DS_Store
+
+# Kotlin
+.kotlin/
+
+# Firebase emulator data
+.firebase/
+
+# Obsidian workspace state
+BantayGastos/.obsidian/workspace.json
+BantayGastos/.obsidian/workspace-mobile.json
