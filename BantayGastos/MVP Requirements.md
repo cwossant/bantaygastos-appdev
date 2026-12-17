@@ -1,22 +1,20 @@
 # MVP Requirements
 
-## Screens
+## Main navigation
 
-1. Login
-2. Dashboard
-3. Add expense
-4. Camera capture
-5. OCR review
-6. Approval queue
-7. Reports
+Dashboard opens first, followed by Expenses, Fraud Detection (Scan), Analytics and Profile. Unlock, entry, review and export are supporting flows.
 
 ## Functional requirements
+
+- Require only an item and a positive amount for manual entry.
+- Place Filter and Sort above item and amount rows.
+- Open the camera from the raised center button. Place Receipt and QR controls below the preview.
 
 - Staff can record cash, e-wallet, and bank expenses.
 - Users can assign categories and compare spending with budgets.
 - Receipt text is extracted on-device and confirmed before saving.
 - Duplicate checks combine image pHash with reference number, amount, and date.
-- Flagged claims enter an owner/admin approval queue.
+- Flagged expenses are saved for human review and correction; they do not enter an approval queue.
 - Audit events form a SHA-256 hash chain.
 - Reports export verified, flagged, and rejected claims as PDF and CSV.
 

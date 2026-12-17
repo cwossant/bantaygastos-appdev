@@ -8,6 +8,10 @@ BantayGastos helps individuals, student organizations, and Philippine MSMEs reco
 
 The main mobile mode is operational. Users need to record an expense, scan a receipt or QR code, understand a possible match, and review spending quickly.
 
+## Grayscale prototype
+
+Open on Dashboard. Use one raised camera button labeled Scan between Expenses and Analytics. Keep Receipt and QR controls below the viewfinder. Present possible duplicates with a warning and side-by-side evidence. Use item and amount as the only required manual fields. Place Filter and Sort above the ledger. Use grayscale until the visual design phase.
+
 ## Visual direction
 
 Use a calm, trustworthy fintech interface with spacious light surfaces, deep teal actions, clear financial numbers, and restrained depth. Let receipt evidence and transaction content carry the visual weight.

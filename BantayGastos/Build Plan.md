@@ -1,10 +1,10 @@
 # Build Plan
 
-1. Database, login, roles, and manual ledger
+1. Java navigation shell, encrypted local storage and two-field manual entry
 2. Receipt capture and OCR
-3. Duplicate detection and approval workflow
+3. Duplicate detection and flagged-expense review
 4. Hash-chained audit trail and Firestore sync
-5. Reports, real-receipt testing, and polish
+5. Analytics, PDF and CSV export, real-receipt testing, and polish
 6. Later-phase features if time allows
 
 ## Testing

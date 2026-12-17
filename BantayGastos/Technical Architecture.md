@@ -2,10 +2,11 @@
 
 ## Client
 
-- Kotlin and Jetpack Compose with Material 3
+- Java-only Android application source with Android Views, XML layouts and Material 3
+- Kotlin source files are prohibited in the app module
 - CameraX for receipt capture
 - Google ML Kit text recognition for OCR
-- Kotlin pHash implementation for image similarity
+- Java pHash implementation for image similarity
 - Vico for charts
 - BiometricPrompt with PIN fallback
 - FLAG_SECURE for sensitive screens

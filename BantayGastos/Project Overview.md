@@ -6,7 +6,7 @@ It unifies cash, GCash, Maya, and bank spending in one ledger, verifies receipts
 
 ## Scope
 
-The MVP includes login, roles, manual ledger entries, receipt capture, OCR review, duplicate detection, approval workflow, audit logging, sync, and reports.
+The MVP includes authentication, manual ledger entries, receipt capture, OCR review, duplicate detection, flagged-expense review, audit logging, sync, analytics, and reports. It does not include an approval queue.
 
 ## Important principle
 

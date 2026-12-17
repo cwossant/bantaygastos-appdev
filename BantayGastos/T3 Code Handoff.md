@@ -17,8 +17,8 @@ The first engineering pass should establish the app shell, navigation, local per
 ## Links
 
 - GitHub repository: https://github.com/cwossant/bantaygastos-appdev
-- Editable Figma file: https://www.figma.com/design/K67ZqbdJ7AxqdQEMrTljqh/BantayGastos
-- Clickable Figma prototype: https://www.figma.com/proto/K67ZqbdJ7AxqdQEMrTljqh/BantayGastos?node-id=2-6&starting-point-node-id=2%3A6
+- Editable Figma file: https://www.figma.com/design/K67ZqbdJ7AxqdQEMrTljqh/BantayGastos?node-id=19-2
+- Clickable Figma prototype: https://www.figma.com/proto/K67ZqbdJ7AxqdQEMrTljqh/BantayGastos?node-id=19-3&starting-point-node-id=19%3A3
 - Obsidian vault folder: `/home/dwayne/Documents/ChatGPT/app dev/BantayGastos`
 - Design source of truth: [[DESIGN]]
 - Design skill index: [[Design Skills/README]]
@@ -34,7 +34,7 @@ Show spending for the selected period, budget remaining, recent expenses, flagge
 
 ### Expenses
 
-Show the local expense ledger with search, filters, status, merchant, amount, category, payment method, date, and sync state. Manual entry starts here through `Add expense`.
+Place Filter and Sort above the ledger. Lead each row with item and amount. Show date, payment method and sync status as supporting details.
 
 ### Fraud Detection
 
@@ -59,9 +59,9 @@ Provide account details, organization information, budgets, categories, security
 
 ### Manual expense entry
 
-`Dashboard or Expenses → Add expense → Amount → Merchant → Date → Payment method → Category → Review → Save locally → Expenses`
+`Dashboard or Expenses → Add expense → Item and amount → Review → Save locally → Expenses`
 
-Validate required fields beside the field. Save the expense locally before attempting cloud sync.
+Require only an item and a positive amount. Show errors beside each field. Default the date and allow optional merchant, payment and category details. Save the expense locally before attempting cloud sync.
 
 ### Receipt scan
 
@@ -91,14 +91,14 @@ If denied, offer `Choose from gallery`, `Review permission`, and return to the m
 
 ## Technical requirements
 
-- Kotlin
+- The Android application source must be written strictly in Java; do not add Kotlin source files to the app module.
 - Android Studio
-- Jetpack Compose
+- Android Views and XML layouts
 - Material 3
 - Android minimum API 26
 - CameraX
 - Google ML Kit text recognition
-- Kotlin pHash or equivalent image hash implementation
+- Java pHash or equivalent image hash implementation
 - Room over SQLite
 - SQLCipher with AES-256
 - WorkManager
@@ -112,7 +112,7 @@ The app must work offline for manual entry, receipt scanning, duplicate checks, 
 
 ## Suggested implementation order
 
-1. Create the Compose app shell and five-destination navigation.
+1. Create the Java app shell and five-destination navigation.
 2. Add the theme, semantic tokens, typography, icons, status components, and spacing from [[DESIGN]].
 3. Add Room and SQLCipher local models for expenses, receipts, scan results, sync queue items, and audit events.
 4. Build manual expense entry and expense list states.
@@ -141,7 +141,7 @@ The app must work offline for manual entry, receipt scanning, duplicate checks, 
 
 ## Prototype coverage
 
-The Figma prototype contains 39 editable low-fidelity screens and 97 verified interactions. It includes Dashboard, Expenses, Analytics, Profile, manual entry, receipt scanning, QR scanning, duplicate matching, unclear receipt recovery, camera permission recovery, offline save states, settings states, and export previews.
+The Figma prototype contains 66 low-fidelity screens across 12 flows and 299 interactions. It includes Dashboard, Expenses, Analytics, Profile, manual entry, receipt scanning, QR scanning, duplicate matching, unclear receipt recovery, camera permission recovery, offline save states, settings states, and export previews.
 
 Figma entry points are:
 
@@ -160,10 +160,6 @@ The prototype uses simulated sample data and simulated scan, OCR, sync, and expo
 - The main navigation has exactly five destinations.
 - A flag means a possible issue and requires human review or correction.
 - Unsynced records remain usable locally and display their sync state.
-
-## Known documentation cleanup
-
-`Build Plan.md` still contains the older phrase `approval workflow`. The approved product direction uses Fraud Detection review and flagged expense resolution. Update that note when the implementation plan is revised.
 
 ## Team
 
